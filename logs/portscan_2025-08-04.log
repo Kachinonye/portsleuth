@@ -1,0 +1,4 @@
+🔍 PortSleuth Scan Started: Mon Aug  4 12:23:48 PM WAT 2025
+Scanning for open ports...
+⚠️ Suspicious port detected: 323
+📄 Log saved to: /home/kachinonye/portsleuth/logs/portscan_2025-08-04.log
